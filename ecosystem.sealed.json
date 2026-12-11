@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-healthcare-digital-twin",
+  "iv": "s3gkoL5-B41Igg_K",
+  "authTag": "xJD9CQAe3QKOqlV2C-odxQ",
+  "ciphertext": "cxa3dyO5wS-kDcjM59knc95t_mVe_oZwHKA8MBriLrXFpluOO5JtLpEWTqm4AMFsfyxpZd_NmkE2DEtf0qbl3J4AvapWpRIW5WmR91MfAllejYC3hsIpIrDvrz3ajwoVI9-y7glgkq37dy-raUkfkj9w1VQbuskRkxwgEe0TkZ-OQ5Ka7uCXkeR38O-zAsMYnTOv9OQ9AEoR0caw3lC4mq1jHxJ9PATa5fdc6kZBH4S7DL7vMqx-Nbc_ntKijg4NDS5KYbz96us-ytVRZXcJr-niIQ9MCjbgs8oDcc_TprBCROkmzbd-gf31u-m5-CnHODHu5OKOpkqX4qXIQ58aWVnnRb7ndydUs3X2vCVKZHbm4Jy3fL7d83UKRNrBfa5ELvaXo03n20mvFIUWZi9W5wvvAMCN9KKyLnaKh_GUVjaTdT40ihsPcFfmJfv7radnYnb2xsKekIQ-TrViPOd1L7igl1WhwVy1ei6USb-s3RE3CUMxCcbu0sNaQGoAU6tR3uptqBBjTtsO6m7V9qYiYy-RtZqHZ49ENejwJ_0Mzy9HlfMbXsV2NW_gd8qVkT4iMIawI74xLqYFBYOckZ7UWKFroLy1VNCjeTWUre5knDf8ouaAMfxZtcmiftEKDAWZ5AhJ4hXiefRnmNJLMf3YayHeL4fpMgyYMO325AQmGa13BZFpLwNKJ-OUP6mOliPVzAyagvZ93gDL0QzjJu0B6NxDKCAsFDjrfD79UWbU8q319bXBPAcb8_8vRMbu4RWKN6EAimsLFA",
+  "encryptedAt": "2026-12-11T08:05:11.876Z"
+}
